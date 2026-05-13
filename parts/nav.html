@@ -1,0 +1,29 @@
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" onclick="navigate('home')">
+        <div class="nav-logo-icon">🥃</div>
+        <span>GlassCups</span>
+      </a>
+
+      <div class="nav-links" id="desktopNav">
+        <a onclick="navigate('home')"             data-page="home">Início</a>
+        <a onclick="navigate('produtos')"         data-page="produtos">Produtos</a>
+        <a onclick="navigate('sustentabilidade')" data-page="sustentabilidade">Sustentabilidade</a>
+        <a onclick="navigate('contato')"          data-page="contato">Contato</a>
+      </div>
+
+      <button class="nav-hamburger" onclick="toggleMobile()" aria-label="Menu">
+        <svg id="iconMenu"  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="mobileNav">
+      <a onclick="navigate('home');closeMobile()"             data-page="home">Início</a>
+      <a onclick="navigate('produtos');closeMobile()"         data-page="produtos">Produtos</a>
+      <a onclick="navigate('sustentabilidade');closeMobile()" data-page="sustentabilidade">Sustentabilidade</a>
+      <a onclick="navigate('contato');closeMobile()"          data-page="contato">Contato</a>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,136 @@
+<div id="page-contato" class="page">
+
+  <section style="background:var(--primary);color:#fff;padding:5rem 0;text-align:center;">
+    <div class="container" style="max-width:56rem;">
+      <h1 style="margin-bottom:1.5rem;">Entre em Contato</h1>
+      <p style="font-size:1.25rem;">Estamos prontos para atender você e criar produtos sustentáveis únicos</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h2>Informações de Contato</h2>
+          <div class="contact-items">
+            <div class="c-item">
+              <div class="c-item-icon">📍</div>
+              <div class="c-item-text">
+                <h3>Localização</h3>
+                <p>Itajaí, Santa Catarina<br>Brasil</p>
+              </div>
+            </div>
+            <div class="c-item">
+              <div class="c-item-icon">✉️</div>
+              <div class="c-item-text">
+                <h3>Email</h3>
+                <a href="mailto:suporte@glasscups.com">suporte@glasscups.com</a>
+              </div>
+            </div>
+            <div class="c-item">
+              <div class="c-item-icon">📞</div>
+              <div class="c-item-text">
+                <h3>Telefone</h3>
+                <p>(47) 98408-1376</p>
+              </div>
+            </div>
+            <div class="c-item">
+              <div class="c-item-icon">🕐</div>
+              <div class="c-item-text">
+                <h3>Horário de Atendimento</h3>
+                <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+              </div>
+            </div>
+          </div>
+          <div class="coleta-box">
+            <h3>Pontos de Coleta</h3>
+            <p>Temos diversos pontos de coleta de garrafas de vidro em Itajaí. Entre em contato para encontrar o mais próximo de você!</p>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h2>Envie uma Mensagem</h2>
+          <div class="alert-success" id="formAlert">
+            Mensagem enviada com sucesso! Entraremos em contato em breve.
+          </div>
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="name">Nome Completo *</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" />
+              </div>
+              <div class="form-group" style="margin-bottom:0;">
+                <label for="company">Empresa</label>
+                <input type="text" id="company" name="company" placeholder="Nome da empresa (opcional)" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Assunto *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Selecione um assunto</option>
+                <option value="orcamento">Solicitar Orçamento</option>
+                <option value="produtos-personalizados">Produtos Personalizados (Lotes)</option>
+                <option value="produtos-prontos">Produtos Prontos (Qualquer Quantidade)</option>
+                <option value="pontos-coleta">Pontos de Coleta</option>
+                <option value="parcerias">Parcerias</option>
+                <option value="outros">Outros</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mensagem *</label>
+              <textarea id="message" name="message" placeholder="Conte-nos mais sobre o que você precisa..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" style="font-size:1rem;">
+              ✉ Enviar Mensagem
+            </button>
+            <p class="form-note">* Campos obrigatórios</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-gray">
+    <div class="container" style="max-width:56rem;">
+      <div class="section-title">
+        <h2>Perguntas Frequentes</h2>
+        <p>Respostas rápidas para as dúvidas mais comuns</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Qual é a quantidade mínima para produtos personalizados?</h3>
+          <p>A quantidade mínima varia de acordo com o tipo de produto e personalização. Entre em contato conosco para receber um orçamento personalizado.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Quanto tempo leva para produzir um pedido personalizado?</h3>
+          <p>O prazo de produção varia conforme a complexidade e quantidade do pedido, geralmente entre 15 a 30 dias úteis. Prazos específicos serão informados no orçamento.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Vocês fazem entregas fora de Itajaí?</h3>
+          <p>Sim! Realizamos entregas para todo o Brasil. Os custos e prazos de entrega serão calculados de acordo com a localização e volume do pedido.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Como posso contribuir doando garrafas?</h3>
+          <p>Você pode levar suas garrafas limpas até um de nossos pontos de coleta. Entre em contato conosco para saber a localização mais próxima de você!</p>
+        </div>
+        <div class="faq-item">
+          <h3>Posso visitar a produção?</h3>
+          <p>Sim! Adoramos receber visitantes. Agende sua visita entrando em contato conosco e conheça de perto nosso processo sustentável.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>

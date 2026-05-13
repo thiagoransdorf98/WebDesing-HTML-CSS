@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlassCups</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" onclick="navigate('home')">
+        <div class="nav-logo-icon">🥃</div>
+        <span>GlassCups</span>
+      </a>
+
+      <div class="nav-links" id="desktopNav">
+        <a onclick="navigate('home')"             data-page="home">Início</a>
+        <a onclick="navigate('produtos')"         data-page="produtos">Produtos</a>
+        <a onclick="navigate('sustentabilidade')" data-page="sustentabilidade">Sustentabilidade</a>
+        <a onclick="navigate('contato')"          data-page="contato">Contato</a>
+      </div>
+
+      <button class="nav-hamburger" onclick="toggleMobile()" aria-label="Menu">
+        <svg id="iconMenu"  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="mobileNav">
+      <a onclick="navigate('home');closeMobile()"             data-page="home">Início</a>
+      <a onclick="navigate('produtos');closeMobile()"         data-page="produtos">Produtos</a>
+      <a onclick="navigate('sustentabilidade');closeMobile()" data-page="sustentabilidade">Sustentabilidade</a>
+      <a onclick="navigate('contato');closeMobile()"          data-page="contato">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <!-- HOME PAGE -->
+  <div id="page-home" class="page active">
+    <!-- Content from pages/home.html -->
+    <section class="hero-img" style="height:600px;">
+      <img src="https://images.unsplash.com/photo-1628525886800-6988e135bb3d?fit=max&fm=jpg&q=80&w=1080" alt="Copos de vidro reciclados" loading="lazy" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Transformando Vidro em Arte Sustentável</h1>
+        <p>Copos e porta-trecos personalizados feitos a partir de garrafas reutilizadas</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" onclick="navigate('produtos')">Ver Produtos</a>
+          <a class="btn btn-white"   onclick="navigate('contato')">Solicitar Orçamento</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>Sobre a GlassCups</h2>
+            <p>A GlassCups nasceu em Itajaí, Santa Catarina, com uma missão clara: transformar o descarte de garrafas de vidro em uma oportunidade de criar produtos únicos e sustentáveis.</p>
+            <p>Acreditamos que cada garrafa tem potencial para se tornar algo especial. Através de técnicas artesanais de corte, polimento e personalização com adesivos e gravação a laser, damos nova vida a materiais que seriam descartados.</p>
+            <p>Hoje, somos referência em produtos sustentáveis personalizados, atendendo empresas, restaurantes, bares e pessoas que buscam fazer a diferença através de suas escolhas.</p>
+          </div>
+          <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1709660274780-d089327578d0?fit=max&fm=jpg&q=80&w=1080" alt="Copos artesanais de vidro" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <div class="section-title"><h2>Nossos Pilares</h2></div>
+        <div class="grid-3">
+          <div class="card card-lg">
+            <div class="icon-circle">🎯</div>
+            <h3>Nossa Missão</h3>
+            <p>Transformar resíduos de vidro em produtos de valor, promovendo a sustentabilidade e gerando oportunidades para artesãos locais.</p>
+          </div>
+          <div class="card card-lg">
+            <div class="icon-circle">👥</div>
+            <h3>Nossa Visão</h3>
+            <p>Ser referência nacional em produtos sustentáveis de vidro, inspirando outras empresas a adotarem práticas mais conscientes.</p>
+          </div>
+          <div class="card card-lg">
+            <div class="icon-circle">🤝</div>
+            <h3>Nossos Valores</h3>
+            <p>Sustentabilidade, qualidade, inovação, valorização do trabalho artesanal e compromisso com a comunidade local.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Por Que Escolher a GlassCups?</h2>
+          <p>Mais do que produtos, oferecemos impacto positivo</p>
+        </div>
+        <div class="grid-4">
+          <div class="card card-center">
+            <div class="icon-circle">♻️</div>
+            <h3>100% Sustentável</h3>
+            <p>Todas as garrafas são coletadas e reutilizadas, reduzindo o impacto ambiental</p>
+          </div>
+          <div class="card card-center">
+            <div class="icon-circle">✨</div>
+            <h3>Personalização Única</h3>
+            <p>Adesivos e gravação a laser para criar produtos exclusivos para sua marca</p>
+          </div>
+          <div class="card card-center">
+            <div class="icon-circle">📍</div>
+            <h3>Localização Estratégica</h3>
+            <p>Em Itajaí, SC, com pontos de coleta e parcerias locais fortalecendo a comunidade</p>
+          </div>
+          <div class="card card-center">
+            <div class="icon-circle">❤️</div>
+            <h3>Feito com Amor</h3>
+            <p>Cada peça é cuidadosamente trabalhada à mão por nossos artesãos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nossos Produtos</h2>
+          <p>Transformação com qualidade e sustentabilidade</p>
+        </div>
+        <div class="preview-grid">
+          <div class="preview-card">
+            <img src="https://images.unsplash.com/photo-1655994293435-d9bcc6768f88?fit=max&fm=jpg&q=80&w=1080" alt="Copos personalizados" loading="lazy" />
+            <div class="preview-overlay">
+              <div class="preview-text">
+                <h3>Copos Personalizados</h3>
+                <p>Perfeitos para bares, restaurantes e eventos</p>
+                <a class="btn btn-primary" onclick="navigate('produtos')">Saiba Mais</a>
+              </div>
+            </div>
+          </div>
+          <div class="preview-card">
+            <img src="https://images.unsplash.com/photo-1718697674389-314687dcde2c?fit=max&fm=jpg&q=80&w=1080" alt="Porta-trecos personalizados" loading="lazy" />
+            <div class="preview-overlay">
+              <div class="preview-text">
+                <h3>Porta-Trecos</h3>
+                <p>Organização sustentável e elegante</p>
+                <a class="btn btn-primary" onclick="navigate('produtos')">Saiba Mais</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-primary">
+      <div class="container" style="max-width:56rem;text-align:center;">
+        <h2>Pronto para Fazer a Diferença?</h2>
+        <p style="font-size:1.25rem;margin-bottom:2rem;">Entre em contato conosco e descubra como podemos personalizar produtos únicos para você</p>
+        <a class="btn btn-white" onclick="navigate('contato')">Fale Conosco</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRODUTOS PAGE -->
+  <div id="page-produtos" class="page">
+    <!-- Content from pages/produtos.html -->
+    <section class="hero-plain">
+      <div class="container" style="max-width:56rem;">
+        <h1>Nossos Produtos</h1>
+        <p>Produtos sustentáveis e personalizados para cada necessidade</p>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <div class="section-title">
+          <h2>Métodos de Personalização</h2>
+          <p>Tecnologia e artesanato para criar peças únicas</p>
+        </div>
+        <div class="grid-2">
+          <div class="card card-lg">
+            <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+              <div class="icon-circle" style="margin:0;">⚡</div>
+              <h3>Gravação a Laser</h3>
+            </div>
+            <p>Tecnologia de ponta para gravações permanentes, precisas e de alta qualidade. Ideal para logos, textos e designs complexos.</p>
+            <ul class="method-list">
+              <li><span class="check">✓</span> Gravação permanente e durável</li>
+              <li><span class="check">✓</span> Alta precisão e detalhamento</li>
+              <li><span class="check">✓</span> Resistente a lavagens</li>
+            </ul>
+          </div>
+          <div class="card card-lg">
+            <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+              <div class="icon-circle" style="margin:0;">🎨</div>
+              <h3>Adesivos Personalizados</h3>
+            </div>
+            <p>Aplicação de adesivos de alta qualidade, permitindo designs coloridos e criativos. Perfeito para eventos e edições especiais.</p>
+            <ul class="method-list">
+              <li><span class="check">✓</span> Cores vibrantes e designs variados</li>
+              <li><span class="check">✓</span> Material resistente</li>
+              <li><span class="check">✓</span> Aplicação profissional</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Produtos Personalizados ao Seu Gosto</h2>
+          <p>Crie produtos exclusivos que representam sua marca</p>
+        </div>
+        <div class="grid-2">
+          <div class="product-card">
+            <div class="product-card-img">
+              <img src="https://images.unsplash.com/photo-1713100380566-ca143913c853?fit=max&fm=jpg&q=80&w=1080" alt="Copos Personalizados ao Gosto do Cliente" loading="lazy" />
+            </div>
+            <div class="product-card-body">
+              <div class="pc-header">
+                <h3>Copos Personalizados ao Gosto do Cliente</h3>
+                <span class="badge">Vendido em Lotes</span>
+              </div>
+              <p>Crie copos exclusivos com sua marca, logo or design. Perfeito para empresas, eventos e ocasiões especiais.</p>
+              <ul class="feature-list">
+                <li><span class="fi">📦</span> Gravação a laser de alta qualidade</li>
+                <li><span class="fi">📦</span> Aplicação de adesivos personalizados</li>
+                <li><span class="fi">📦</span> Vendido em lotes (mínimo a consultar)</li>
+                <li><span class="fi">📦</span> Ideal para restaurantes, bares e empresas</li>
+              </ul>
+              <a class="btn btn-primary btn-full" onclick="navigate('contato')">Solicitar Orçamento</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-img">
+              <img src="https://images.unsplash.com/photo-1718697674389-314687dcde2c?fit=max&fm=jpg&q=80&w=1080" alt="Porta-Trecos Personalizados" loading="lazy" />
+            </div>
+            <div class="product-card-body">
+              <div class="pc-header">
+                <h3>Porta-Trecos Personalizados</h3>
+                <span class="badge">Vendido em Lotes</span>
+              </div>
+              <p>Organizadores versáteis feitos de vidro reciclado, customizados de acordo com suas necessidades.</p>
+              <ul class="feature-list">
+                <li><span class="fi">📦</span> Tamanhos e designs variados</li>
+                <li><span class="fi">📦</span> Personalização completa</li>
+                <li><span class="fi">📦</span> Vendido em lotes</li>
+                <li><span class="fi">📦</span> Perfeito para brindes corporativos</li>
+              </ul>
+              <a class="btn btn-primary btn-full" onclick="navigate('contato')">Solicitar Orçamento</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <div class="section-title">
+          <h2>Produtos Prontos GlassCups</h2>
+          <p>Designs exclusivos disponíveis em qualquer quantidade</p>
+        </div>
+        <div class="ready-card">
+          <div class="ready-inner">
+            <div class="ready-img">
+              <img src="https://images.unsplash.com/photo-1713100380566-ca143913c853?fit=max&fm=jpg&q=80&w=1080" alt="Copos com Design GlassCups" loading="lazy" />
+            </div>
+            <div class="ready-body">
+              <h3>Copos com Design GlassCups</h3>
+              <span class="badge badge-accent" style="display:inline-block;margin-bottom:1rem;">Qualquer Quantidade</span>
+              <p style="color:var(--gray-700);margin-bottom:1.5rem;line-height:1.6;">Copos criados e personalizados pela nossa equipe, prontos para compra em qualquer quantidade.</p>
+              <ul class="feature-list" style="margin-bottom:1.5rem;">
+                <li><span class="fi">🛒</span> Designs exclusivos GlassCups</li>
+                <li><span class="fi">🛒</span> Pronto para entrega</li>
+                <li><span class="fi">🛒</span> Qualquer quantidade disponível</li>
+                <li><span class="fi">🛒</span> Diversos modelos em estoque</li>
+              </ul>
+              <a class="btn btn-accent btn-full" onclick="navigate('contato')">Comprar Agora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Quem São Nossos Clientes?</h2>
+          <p>Atendemos diversos segmentos com soluções personalizadas</p>
+        </div>
+        <div class="grid-4">
+          <div class="audience-card"><div class="emoji">🏢</div><h3>Empresas</h3><p>Brindes corporativos e produtos personalizados</p></div>
+          <div class="audience-card"><div class="emoji">🍽️</div><h3>Restaurantes</h3><p>Copos exclusivos para sua marca</p></div>
+          <div class="audience-card"><div class="emoji">🍺</div><h3>Bares e Lanchonetes</h3><p>Produtos diferenciados para seus clientes</p></div>
+          <div class="audience-card"><div class="emoji">👥</div><h3>Grupos e Eventos</h3><p>Lembranças especiais e sustentáveis</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-primary">
+      <div class="container" style="max-width:56rem;text-align:center;">
+        <h2>Pronto para Criar Seus Produtos Personalizados?</h2>
+        <p style="font-size:1.25rem;margin-bottom:2rem;">Entre em contato e solicite um orçamento sem compromisso</p>
+        <a class="btn btn-white" onclick="navigate('contato')">Solicitar Orçamento</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- SUSTENTABILIDADE PAGE -->
+  <div id="page-sustentabilidade" class="page">
+    <!-- Content from pages/sustentabilidade.html -->
+    <section class="hero-img" style="height:500px;">
+      <img src="https://images.unsplash.com/photo-1764173039868-451001f8b3a7?fit=max&fm=jpg&q=80&w=1080" alt="Copos sustentáveis" loading="lazy" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Compromisso com o Meio Ambiente</h1>
+        <p>Cada garrafa reutilizada é um passo em direção a um futuro mais sustentável</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nosso Impacto Ambiental</h2>
+          <p>Números que refletem nosso compromisso com a sustentabilidade</p>
+        </div>
+        <div class="impact-grid">
+          <div class="impact-card"><div class="emoji">♻️</div><div class="number">10.000+</div><p>Garrafas Recicladas</p></div>
+          <div class="impact-card"><div class="emoji">🌳</div><div class="number">5 ton</div><p>CO₂ Evitado</p></div>
+          <div class="impact-card"><div class="emoji">💧</div><div class="number">50.000L</div><p>Água Economizada</p></div>
+          <div class="impact-card"><div class="emoji">⚡</div><div class="number">30%</div><p>Menos Energia</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nosso Processo Sustentável</h2>
+          <p>Da coleta à entrega, cada etapa é pensada para minimizar o impacto ambiental</p>
+        </div>
+        <div class="grid-3">
+          <div class="card card-lg">
+            <div class="icon-circle">♻️</div>
+            <h3>1. Coleta Responsável</h3>
+            <p>Mantemos pontos de coleta estratégicos em Itajaí para facilitar o descarte correto de garrafas de vidro pela comunidade.</p>
+            <ul class="dot-list">
+              <li><span class="dot">•</span> Pontos de coleta em parceria com estabelecimentos locais</li>
+              <li><span class="dot">•</span> Logística otimizada para reduzir emissões</li>
+              <li><span class="dot">•</span> Educação ambiental na comunidade</li>
+            </ul>
+          </div>
+          <div class="card card-lg">
+            <div class="icon-circle">❤️</div>
+            <h3>2. Transformação Artesanal</h3>
+            <p>Cada garrafa é cuidadosamente transformada por artesãos locais, usando técnicas que minimizam desperdícios e valorizam o trabalho manual.</p>
+            <ul class="dot-list">
+              <li><span class="dot">•</span> Processos de baixo consumo energético</li>
+              <li><span class="dot">•</span> Aproveitamento máximo do material</li>
+              <li><span class="dot">•</span> Geração de empregos locais</li>
+            </ul>
+          </div>
+          <div class="card card-lg">
+            <div class="icon-circle">🌲</div>
+            <h3>3. Entrega Consciente</h3>
+            <p>Utilizamos embalagens recicláveis e otimizamos nossas entregas para reduzir a pegada de carbono no transporte.</p>
+            <ul class="dot-list">
+              <li><span class="dot">•</span> Embalagens 100% recicláveis</li>
+              <li><span class="dot">•</span> Rotas de entrega otimizadas</li>
+              <li><span class="dot">•</span> Parcerias com transportadoras sustentáveis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Por Que o Vidro?</h2>
+          <p>O vidro é um dos materiais mais sustentáveis para reciclagem</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-card-hd"><span>♻️</span><h3>100% Reciclável</h3></div>
+            <p>O vidro pode ser reciclado infinitas vezes sem perder qualidade, tornando-o um material perfeito para a economia circular. Cada garrafa que reutilizamos evita a extração de novas matérias-primas.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-hd"><span>💧</span><h3>Economia de Recursos</h3></div>
+            <p>A reutilização de garrafas economiza água, energia e reduz significativamente as emissões de CO₂ em comparação com a produção de vidro novo, contribuindo para um planeta mais saudável.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-hd"><span>📊</span><h3>Redução de Resíduos</h3></div>
+            <p>Cada garrafa transformada é uma garrafa a menos nos aterros sanitários. Contribuímos ativamente para a redução do volume de resíduos sólidos e para a limpeza do meio ambiente.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card-hd"><span>👥</span><h3>Impacto Social</h3></div>
+            <p>Nosso trabalho gera oportunidades para artesãos locais e promove a conscientização ambiental na comunidade, criando um ciclo virtuoso de sustentabilidade e desenvolvimento local.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-primary">
+      <div class="container">
+        <div class="section-title white">
+          <h2>Faça Parte Dessa Mudança</h2>
+          <p>Encontre nossos pontos de coleta e contribua com a sustentabilidade</p>
+        </div>
+        <div class="join-grid">
+          <div class="join-card">
+            <h3>Como Participar?</h3>
+            <ul class="join-list">
+              <li><span class="num">1.</span> Separe suas garrafas de vidro limpas</li>
+              <li><span class="num">2.</span> Leve até um de nossos pontos de coleta</li>
+              <li><span class="num">3.</span> Ajude-nos a criar produtos sustentáveis</li>
+            </ul>
+          </div>
+          <div class="join-card">
+            <h3>Pontos de Coleta</h3>
+            <p>Temos diversos pontos de coleta espalhados por Itajaí e região. Entre em contato conosco para encontrar o mais próximo de você!</p>
+            <a class="btn btn-white" onclick="navigate('contato')">Encontrar Ponto de Coleta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Parcerias Sustentáveis</h2>
+          <p>Trabalhamos with instituições locais para ampliar nosso impacto positivo</p>
+        </div>
+        <div class="partner-box">
+          <p>Nossas parcerias com instituições de artesanato e cooperativas locais garantem que cada produto GlassCups contribui não apenas para o meio ambiente, mas também para o desenvolvimento social e econômico de nossa comunidade.</p>
+          <a class="btn btn-primary" onclick="navigate('contato')">Conheça Nossas Parcerias</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTATO PAGE -->
+  <div id="page-contato" class="page">
+    <!-- Content from pages/contato.html -->
+    <section style="background:var(--primary);color:#fff;padding:5rem 0;text-align:center;">
+      <div class="container" style="max-width:56rem;">
+        <h1 style="margin-bottom:1.5rem;">Entre em Contato</h1>
+        <p style="font-size:1.25rem;">Estamos prontos para atender você e criar produtos sustentáveis únicos</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <h2>Informações de Contato</h2>
+            <div class="contact-items">
+              <div class="c-item">
+                <div class="c-item-icon">📍</div>
+                <div class="c-item-text">
+                  <h3>Localização</h3>
+                  <p>Itajaí, Santa Catarina<br>Brasil</p>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-item-icon">✉️</div>
+                <div class="c-item-text">
+                  <h3>Email</h3>
+                  <a href="mailto:suporte@glasscups.com">suporte@glasscups.com</a>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-item-icon">📞</div>
+                <div class="c-item-text">
+                  <h3>Telefone</h3>
+                  <p>(47) 98408-1376</p>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-item-icon">🕐</div>
+                <div class="c-item-text">
+                  <h3>Horário de Atendimento</h3>
+                  <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                </div>
+              </div>
+            </div>
+            <div class="coleta-box">
+              <h3>Pontos de Coleta</h3>
+              <p>Temos diversos pontos de coleta de garrafas de vidro em Itajaí. Entre em contato para encontrar o mais próximo de você!</p>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h2>Envie uma Mensagem</h2>
+            <div class="alert-success" id="formAlert">
+              Mensagem enviada com sucesso! Entraremos em contato em breve.
+            </div>
+            <form id="contactForm" onsubmit="submitForm(event)">
+              <div class="form-row">
+                <div class="form-group" style="margin-bottom:0;">
+                  <label for="name">Nome Completo *</label>
+                  <input type="text" id="name" name="name" placeholder="Seu nome" required />
+                </div>
+                <div class="form-group" style="margin-bottom:0;">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group" style="margin-bottom:0;">
+                  <label for="phone">Telefone</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000" />
+                </div>
+                <div class="form-group" style="margin-bottom:0;">
+                  <label for="company">Empresa</label>
+                  <input type="text" id="company" name="company" placeholder="Nome da empresa (opcional)" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Assunto *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Selecione um assunto</option>
+                  <option value="orcamento">Solicitar Orçamento</option>
+                  <option value="produtos-personalizados">Produtos Personalizados (Lotes)</option>
+                  <option value="produtos-prontos">Produtos Prontos (Qualquer Quantidade)</option>
+                  <option value="pontos-coleta">Pontos de Coleta</option>
+                  <option value="parcerias">Parcerias</option>
+                  <option value="outros">Outros</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Mensagem *</label>
+                <textarea id="message" name="message" placeholder="Conte-nos mais sobre o que você precisa..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" style="font-size:1rem;">
+                ✉ Enviar Mensagem
+              </button>
+              <p class="form-note">* Campos obrigatórios</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container" style="max-width:56rem;">
+        <div class="section-title">
+          <h2>Perguntas Frequentes</h2>
+          <p>Respostas rápidas para as dúvidas mais comuns</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Qual é a quantidade mínima para produtos personalizados?</h3>
+            <p>A quantidade mínima varia de acordo com o tipo de produto e personalização. Entre em contato conosco para receber um orçamento personalizado.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Quanto tempo leva para produzir um pedido personalizado?</h3>
+            <p>O prazo de produção varia conforme a complexidade e quantidade do pedido, geralmente entre 15 a 30 dias úteis. Prazos específicos serão informados no orçamento.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Vocês fazem entregas fora de Itajaí?</h3>
+            <p>Sim! Realizamos entregas para todo o Brasil. Os custos e prazos de entrega serão calculados de acordo com a localização e volume do pedido.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Como posso contribuir doando garrafas?</h3>
+            <p>Você pode levar suas garrafas limpas até um de nossos pontos de coleta. Entre em contato conosco para saber a localização mais próxima de você!</p>
+          </div>
+          <div class="faq-item">
+            <h3>Posso visitar a produção?</h3>
+            <p>Sim! Adoramos receber visitantes. Agende sua visita entrando em contato conosco e conheça de perto nosso processo sustentável.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 404 PAGE -->
+  <div id="page-404" class="page">
+    <!-- Content from pages/404.html -->
+    <div class="not-found">
+      <div class="not-found-inner">
+        <div class="big">404</div>
+        <h2>Página Não Encontrada</h2>
+        <p>Desculpe, a página que você está procurando não existe.</p>
+        <a class="btn btn-primary" onclick="navigate('home')" style="display:inline-flex;align-items:center;gap:.5rem;">
+          🏠 Voltar para Início
+        </a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon">🥃</div>
+          <span>GlassCups</span>
+        </div>
+        <p>Transformando garrafas de vidro em produtos únicos e sustentáveis. Cada copo conta uma história de renovação e cuidado com o meio ambiente.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Links Rápidos</h3>
+        <ul class="footer-links">
+          <li><a onclick="navigate('produtos')">Produtos</a></li>
+          <li><a onclick="navigate('sustentabilidade')">Sustentabilidade</a></li>
+          <li><a onclick="navigate('contato')">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contato</h3>
+        <ul class="footer-contact">
+          <li><span class="ico">📍</span><span>Itajaí, Santa Catarina</span></li>
+          <li><span class="ico">✉️</span><a href="mailto:suporte@glasscups.com">suporte@glasscups.com</a></li>
+          <li><span class="ico">📞</span><span>(47) 98408-1376</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p id="footerYear"></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
