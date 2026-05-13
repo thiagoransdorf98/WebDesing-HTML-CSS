@@ -30,8 +30,7 @@ img  { display: block; max-width: 100%; }
 a    { text-decoration: none; cursor: pointer; }
 
 /* ── PAGES ── */
-.page { display: none; }
-.page.active { display: block; }
+.page { display: block; }
 
 /* ── CONTAINER ── */
 .container { max-width: 80rem; margin: 0 auto; padding: 0 1rem; }
@@ -39,8 +38,10 @@ a    { text-decoration: none; cursor: pointer; }
 @media (min-width: 1024px) { .container { padding: 0 2rem; } }
 
 /* ════════════════════════════════════
-   NAVIGATION
+   NAVIGATION (CSS Only Mobile Menu)
 ════════════════════════════════════ */
+#menu-toggle { display: none; }
+
 nav {
   background: #fff;
   box-shadow: 0 1px 3px rgba(0,0,0,.1);
@@ -79,8 +80,12 @@ nav {
 .nav-hamburger:hover { color: var(--primary); background: var(--gray-100); }
 @media (min-width: 768px) { .nav-hamburger { display: none; } }
 
+/* Checkbox Hack Logic */
+#menu-toggle:checked ~ .nav-mobile { display: block; }
+#menu-toggle:checked ~ .nav-inner .nav-hamburger #iconMenu { display: none; }
+#menu-toggle:checked ~ .nav-inner .nav-hamburger #iconClose { display: block !important; }
+
 .nav-mobile { display: none; border-top: 1px solid var(--gray-100); padding: 1rem 0; }
-.nav-mobile.open { display: block; }
 .nav-mobile a {
   display: block; padding: .5rem 1rem;
   color: var(--gray-600); transition: color .15s, background .15s;

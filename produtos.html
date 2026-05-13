@@ -1,3 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlassCups - Produtos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .active-produtos { color: var(--primary) !important; font-weight: 600 !important; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <input type="checkbox" id="menu-toggle">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <div class="nav-logo-icon">🥃</div>
+        <span>GlassCups</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html"            class="active-home">Início</a>
+        <a href="produtos.html"         class="active-produtos">Produtos</a>
+        <a href="sustentabilidade.html" class="active-sustentabilidade">Sustentabilidade</a>
+        <a href="contato.html"          class="active-contato">Contato</a>
+      </div>
+
+      <label class="nav-hamburger" for="menu-toggle" aria-label="Menu">
+        <svg id="iconMenu"  xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </label>
+    </div>
+
+    <div class="nav-mobile">
+      <a href="index.html"            class="active-home">Início</a>
+      <a href="produtos.html"         class="active-produtos">Produtos</a>
+      <a href="sustentabilidade.html" class="active-sustentabilidade">Sustentabilidade</a>
+      <a href="contato.html"          class="active-contato">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<main>
 <div id="page-produtos" class="page">
 
   <section class="hero-plain">
@@ -65,7 +110,7 @@
               <li><span class="fi">📦</span> Vendido em lotes (mínimo a consultar)</li>
               <li><span class="fi">📦</span> Ideal para restaurantes, bares e empresas</li>
             </ul>
-            <a class="btn btn-primary btn-full" onclick="navigate('contato')">Solicitar Orçamento</a>
+            <a class="btn btn-primary btn-full" href="contato.html">Solicitar Orçamento</a>
           </div>
         </div>
         <div class="product-card">
@@ -84,7 +129,7 @@
               <li><span class="fi">📦</span> Vendido em lotes</li>
               <li><span class="fi">📦</span> Perfeito para brindes corporativos</li>
             </ul>
-            <a class="btn btn-primary btn-full" onclick="navigate('contato')">Solicitar Orçamento</a>
+            <a class="btn btn-primary btn-full" href="contato.html">Solicitar Orçamento</a>
           </div>
         </div>
       </div>
@@ -112,7 +157,7 @@
               <li><span class="fi">🛒</span> Qualquer quantidade disponível</li>
               <li><span class="fi">🛒</span> Diversos modelos em estoque</li>
             </ul>
-            <a class="btn btn-accent btn-full" onclick="navigate('contato')">Comprar Agora</a>
+            <a class="btn btn-accent btn-full" href="contato.html">Comprar Agora</a>
           </div>
         </div>
       </div>
@@ -138,8 +183,45 @@
     <div class="container" style="max-width:56rem;text-align:center;">
       <h2>Pronto para Criar Seus Produtos Personalizados?</h2>
       <p style="font-size:1.25rem;margin-bottom:2rem;">Entre em contato e solicite um orçamento sem compromisso</p>
-      <a class="btn btn-white" onclick="navigate('contato')">Solicitar Orçamento</a>
+      <a class="btn btn-white" href="contato.html">Solicitar Orçamento</a>
     </div>
   </section>
 
 </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon">🥃</div>
+          <span>GlassCups</span>
+        </div>
+        <p>Transformando garrafas de vidro em produtos únicos e sustentáveis. Cada copo conta uma história de renovação e cuidado com o meio ambiente.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Links Rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="sustentabilidade.html">Sustentabilidade</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contato</h3>
+        <ul class="footer-contact">
+          <li><span class="ico">📍</span><span>Itajaí, Santa Catarina</span></li>
+          <li><span class="ico">✉️</span><a href="mailto:suporte@glasscups.com">suporte@glasscups.com</a></li>
+          <li><span class="ico">📞</span><span>(47) 98408-1376</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 GlassCups. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
